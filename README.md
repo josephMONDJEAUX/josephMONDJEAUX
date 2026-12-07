@@ -42,8 +42,8 @@ La production de pétrole bouge peu, mais la valeur des exportations a été mul
 
 | Autres projets | Ce que j'ai fait | Outils |
 |---|---|---|
+| **[Analyse e-commerce Olist (Brésil)](https://github.com/josephMONDJEAUX/olist-ecommerce-bresil-powerbi)** | Profiling de 9 fichiers (~1,5 M de lignes), entrepôt SQL Server, dashboard ventes, livraison et satisfaction : un retard fait perdre 2 points de note | Python · SQL Server · Power BI |
 | **[Analyse des ventes Bike Store](https://github.com/josephMONDJEAUX/sql_skills)** | Analyse des ventes, clients, produits et commandes avec des requêtes SQL | SQL Server |
-| **Analyse e-commerce Olist (Brésil)** | Nettoyage de 9 jeux de données (~1,5 M de lignes), pipeline SQL Server, dashboard CA, panier moyen, délais de livraison et satisfaction | SQL Server · Python · Power BI |
 | **Scoring du risque Trade Finance** | Pipelines ETL multi-sources, modèle de scoring expliqué, prototype d'aide à la décision | Python · XGBoost · SHAP · Streamlit |
 
 ## 🧰 Ma boîte à outils
