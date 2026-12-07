@@ -40,11 +40,9 @@ La production de pétrole bouge peu, mais la valeur des exportations a été mul
 </tr>
 </table>
 
-| Projet | Ce que j'ai fait | Outils |
+| Autres projets | Ce que j'ai fait | Outils |
 |---|---|---|
-| **[Data Warehouse SQL](https://github.com/josephMONDJEAUX/sql-data-warehouse-project)** | Architecture Bronze / Silver / Gold, ETL des données ERP et CRM, modélisation et analyses | SQL Server · T-SQL |
 | **[Analyse des ventes Bike Store](https://github.com/josephMONDJEAUX/sql_skills)** | Analyse des ventes, clients, produits et commandes avec des requêtes SQL | SQL Server |
-| **[Prédiction de souscription bancaire](https://github.com/josephMONDJEAUX/Machine-Learning-depotpredict-project)** | Identifier les clients susceptibles d'ouvrir un compte épargne bloqué, à partir de données marketing | Python · scikit-learn |
 | **Analyse e-commerce Olist (Brésil)** | Nettoyage de 9 jeux de données (~1,5 M de lignes), pipeline SQL Server, dashboard CA, panier moyen, délais de livraison et satisfaction | SQL Server · Python · Power BI |
 | **Scoring du risque Trade Finance** | Pipelines ETL multi-sources, modèle de scoring expliqué, prototype d'aide à la décision | Python · XGBoost · SHAP · Streamlit |
 
