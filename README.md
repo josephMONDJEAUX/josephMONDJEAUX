@@ -1,124 +1,88 @@
-# Hi, I'm Joseph Mondjeaux 👋
+<img src="banner.svg" alt="Joseph Mondjeaux, Data Analyst" width="100%"/>
 
-### Data Scientist | AI & Automation Engineer | Big Data Analytics Engineer
+<div align="center">
 
-I'm an engineer in **Big Data Analytics** from EIDIA, Université Euromed de Fès, Morocco. I build data-driven solutions, AI-powered automation workflows, machine learning models, and web applications.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joseph--mondjeaux-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-mondjeaux)
+[![Email](https://img.shields.io/badge/Email-mondjeaux%40gmail.com-EC4647?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mondjeaux@gmail.com)
+![Disponible](https://img.shields.io/badge/Disponible-imm%C3%A9diatement-00B894?style=for-the-badge)
 
-My goal is to turn complex data and repetitive processes into practical, scalable solutions.
+</div>
 
-- 🔭 **Currently working on:** AI-powered content generation, automation pipelines, and intelligent web applications.
-- 🧠 **Specialties:** Data Science, Machine Learning, Generative AI, Big Data, and Business Intelligence.
-- 💻 **Also experienced in:** Web development, Android development with Java, and project management.
-- 📊 **Favorite approach:** Combining data analysis, automation, and software engineering to solve real-world problems.
-- 🌍 **Languages:** French and English.
-- 📫 **GitHub:** [@josephMONDJEAUX](https://github.com/josephMONDJEAUX)
+## 👋 Bonjour, moi c'est Joseph
 
----
+Ingénieur d'État en **Big Data Analytics** (EIDIA, Université Euromed de Fès, 2026), je cherche un poste de **Data Analyst**.
 
-## 🛠️ Tech Stack & Skills
+Ce que j'aime : partir de données brutes et en sortir une réponse claire. Collecte, nettoyage, modélisation, indicateurs, tableau de bord, puis la phrase qui dit ce que ça change pour la décision.
 
-### 👨‍💻 Programming Languages
+- 🏦 **Banque** : scoring du risque Trade Finance chez Bank of Africa (Python, XGBoost, SHAP, Streamlit)
+- 🚀 **Start-up** : tableaux de bord Power BI et outils d'analyse en Python chez Blaise & Co
+- 🏠 **Location courte durée** : automatisation et BI pour Terre & Mer (n8n, Notion, application web de suivi des KPI)
+- 🇬🇦 **En ce moment** : une série de projets data sur l'économie du Gabon, publiée sur LinkedIn
 
-![My Skills](https://skillicons.dev/icons?i=python,java,js,php,html,css&perline=6)
+## 📊 Projets à la une
 
-### 🌐 Web & Mobile Development
+<table>
+<tr>
+<td width="55%">
+<a href="https://github.com/josephMONDJEAUX/gabon-economie-baril-powerbi">
+<img src="https://raw.githubusercontent.com/josephMONDJEAUX/gabon-economie-baril-powerbi/main/dashboard.png" alt="Tableau de bord Gabon"/>
+</a>
+</td>
+<td>
 
-![My Skills](https://skillicons.dev/icons?i=nodejs,nextjs,androidstudio,xml&perline=4)
+### [🇬🇦 Gabon : une économie au rythme du baril](https://github.com/josephMONDJEAUX/gabon-economie-baril-powerbi)
 
-**Additional technologies:** JavaScript, PHP, HTML5, CSS3, XML, and Android development with Java.
+La production de pétrole bouge peu, mais la valeur des exportations a été multipliée par 2,5 entre 2020 et 2022. Le prix du baril fait la pluie et le beau temps, jusque dans le budget de l'État.
 
-### 🤖 Data Science, Machine Learning & AI
+`Power BI` `DAX` `Modèle en étoile` `Indices base 100`
 
-![My Skills](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&perline=4)
+</td>
+</tr>
+</table>
 
-**Tools & techniques:** Pandas, NumPy, XGBoost, Random Forest, Logistic Regression, SMOTE, SHAP, feature engineering, model evaluation, and generative AI.
+| Projet | Ce que j'ai fait | Outils |
+|---|---|---|
+| **[Data Warehouse SQL](https://github.com/josephMONDJEAUX/sql-data-warehouse-project)** | Architecture Bronze / Silver / Gold, ETL des données ERP et CRM, modélisation et analyses | SQL Server · T-SQL |
+| **[Analyse des ventes Bike Store](https://github.com/josephMONDJEAUX/sql_skills)** | Analyse des ventes, clients, produits et commandes avec des requêtes SQL | SQL Server |
+| **[Prédiction de souscription bancaire](https://github.com/josephMONDJEAUX/Machine-Learning-depotpredict-project)** | Identifier les clients susceptibles d'ouvrir un compte épargne bloqué, à partir de données marketing | Python · scikit-learn |
+| **Analyse e-commerce Olist (Brésil)** | Nettoyage de 9 jeux de données (~1,5 M de lignes), pipeline SQL Server, dashboard CA, panier moyen, délais de livraison et satisfaction | SQL Server · Python · Power BI |
+| **Scoring du risque Trade Finance** | Pipelines ETL multi-sources, modèle de scoring expliqué, prototype d'aide à la décision | Python · XGBoost · SHAP · Streamlit |
 
-**AI & automation:** Claude API, Claude Code, OpenRouter, Whisper, Apify, n8n, and API integration.
+## 🧰 Ma boîte à outils
 
-### 🗄️ Big Data, Databases & Business Intelligence
+<div align="center">
 
-![My Skills](https://skillicons.dev/icons?i=mysql,postgres,mongodb,anaconda&perline=4)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Data technologies:** SQL Server, SQL, ETL pipelines, data profiling, data cleaning, data warehousing, Hadoop, Spark, and Spark SQL.
+</div>
 
-**Business Intelligence:** Power BI, DAX, data modeling, dashboard design, and Microsoft Excel.
+| Je sais faire | Concrètement |
+|---|---|
+| 🧹 Préparer les données | ETL, nettoyage, Power Query, SQL |
+| 🧱 Modéliser | Modèle en étoile, Data Warehouse, mesures DAX |
+| 📈 Visualiser | Tableaux de bord Power BI lisibles et sourcés |
+| 🤖 Aller plus loin | Statistiques, machine learning, automatisation |
 
-### ⚙️ Development Tools & Cloud
+## 📈 Activité GitHub
 
-![My Skills](https://skillicons.dev/icons?i=git,github,docker,linux,vscode,aws,azure,gcp&perline=4)
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=josephMONDJEAUX&show_icons=true&hide_border=true&bg_color=0B1426&title_color=F2A600&icon_color=00B894&text_color=B9C6DA" alt="Statistiques GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josephMONDJEAUX&layout=compact&hide_border=true&bg_color=0B1426&title_color=F2A600&text_color=B9C6DA" alt="Langages"/>
+</div>
 
-**Other skills:** Streamlit, Vercel, API integration, workflow automation, technical modeling, and project management.
+## 📫 On en parle ?
 
----
+Je suis basé à Fès, mobile, et disponible tout de suite. Le plus simple : un message sur [LinkedIn](https://www.linkedin.com/in/joseph-mondjeaux) ou un email à **mondjeaux@gmail.com**.
 
-## 🚀 Featured Projects
-
-### 1. International Trade Finance Risk Scoring
-
-**Tech stack:** Python · Scikit-learn · XGBoost · SHAP · Streamlit
-
-- Developed machine learning models to assess risks associated with international trade finance transactions.
-- Built multi-source ETL pipelines covering 3,000 transactions, 26 variables, and 20 countries.
-- Compared Logistic Regression, Random Forest, and XGBoost, using SMOTE to address class imbalance.
-- Achieved an AUC-ROC of approximately **0.99** and used SHAP for model interpretability.
-- Developed a Streamlit prototype for interactive risk scoring.
-
-### 2. AI-Powered Advertising Automation
-
-**Tech stack:** Python · Claude API · OpenRouter · Apify · AI workflows
-
-- Contributed to an eight-stage AI pipeline for generating brand-compliant advertising creatives.
-- Automated workflows from competitor ad analysis to creative generation and social media publishing.
-- Integrated automated quality checks before and after content generation.
-- Analyzed Instagram and TikTok videos using transcription and AI-based classification.
-
-### 3. E-commerce Analytics: Olist Dataset
-
-**Tech stack:** SQL Server · Python · Power BI · DAX
-
-- Profiled nine datasets containing approximately 1.5 million rows.
-- Built SQL staging and data-cleaning pipelines.
-- Designed a star-schema Power BI data model.
-- Developed analytical dashboards and DAX measures based on 99,441 orders.
-
-### 4. Big Data & Data Warehouse
-
-**Tech stack:** SQL · Hadoop · Spark · ETL
-
-- Designed a Bronze/Silver/Gold data architecture.
-- Integrated ERP and CRM data using SQL-based ETL workflows.
-- Processed distributed logs using MapReduce and Spark SQL.
-
-### 5. Business Process Automation
-
-**Tech stack:** n8n · Notion · APIs · Web Development
-
-- Built workflows to centralize Airbnb and Booking reservations.
-- Automated task assignment and weekly reporting.
-- Contributed to a web-based operational monitoring application.
-
----
-
-## 🎓 Education
-
-**Engineering Degree in Big Data Analytics**  
-EIDIA, Université Euromed de Fès · 2023–2026
-
-**Bachelor's Degree in Computer Engineering**  
-SUP'Management, Fès · 2020–2023
-
----
-
-## 📈 My GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=josephMONDJEAUX&show_icons=true&hide_border=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=josephMONDJEAUX&layout=compact&hide_border=true&theme=tokyonight)
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in opportunities involving Data Science, Artificial Intelligence, Big Data, Business Intelligence, and intelligent automation.
-
-**Let's build something useful with data and AI!** 🚀
+<div align="center">
+<sub>Français langue maternelle · Anglais intermédiaire à avancé · Sport, voyage, cinéma</sub>
+</div>

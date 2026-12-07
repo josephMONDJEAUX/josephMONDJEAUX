@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1426"/>
+      <stop offset="1" stop-color="#13284A"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#257DE0" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#257DE0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <style>
+      .bar { transform-box: fill-box; transform-origin: bottom; animation: grow 1.4s cubic-bezier(.2,.8,.2,1) both; }
+      .b2 { animation-delay: .1s } .b3 { animation-delay: .2s } .b4 { animation-delay: .3s }
+      .b5 { animation-delay: .4s } .b6 { animation-delay: .5s } .b7 { animation-delay: .6s }
+      @keyframes grow { from { transform: scaleY(0) } to { transform: scaleY(1) } }
+      .line { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.2s ease-out .4s forwards; }
+      @keyframes draw { to { stroke-dashoffset: 0 } }
+      .dot { animation: pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+      .fade { animation: fade 1s ease-out both; }
+      .f2 { animation-delay: .3s } .f3 { animation-delay: .6s }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Texte -->
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <text class="fade" x="70" y="88" fill="#F2A600" font-size="16" font-weight="700" letter-spacing="4">DATA ANALYST · BI · DATA ENGINEERING</text>
+    <text class="fade f2" x="68" y="152" fill="#FFFFFF" font-size="54" font-weight="800">Joseph Mondjeaux</text>
+    <text class="fade f3" x="70" y="196" fill="#B9C6DA" font-size="21">Je transforme des données brutes en décisions.</text>
+    <g class="fade f3" font-size="15" fill="#FFFFFF">
+      <rect x="70" y="222" width="86" height="30" rx="15" fill="#257DE0"/>
+      <text x="113" y="242" text-anchor="middle" font-weight="600">Power BI</text>
+      <rect x="166" y="222" width="70" height="30" rx="15" fill="#00B894"/>
+      <text x="201" y="242" text-anchor="middle" font-weight="600">SQL</text>
+      <rect x="246" y="222" width="82" height="30" rx="15" fill="#F47230"/>
+      <text x="287" y="242" text-anchor="middle" font-weight="600">Python</text>
+      <rect x="338" y="222" width="118" height="30" rx="15" fill="none" stroke="#F2A600" stroke-width="1.5"/>
+      <text x="397" y="242" text-anchor="middle" fill="#F2A600" font-weight="600">Fès · Maroc</text>
+    </g>
+  </g>
+
+  <!-- Graphique -->
+  <g transform="translate(760,50)">
+    <rect x="0" y="0" width="380" height="200" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <g fill="#257DE0">
+      <rect class="bar b1" x="30"  y="120" width="30" height="60" rx="4"/>
+      <rect class="bar b2" x="78"  y="140" width="30" height="40" rx="4"/>
+      <rect class="bar b3" x="126" y="100" width="30" height="80" rx="4"/>
+      <rect class="bar b4" x="174" y="50"  width="30" height="130" rx="4" fill="#F2A600"/>
+      <rect class="bar b5" x="222" y="82"  width="30" height="98" rx="4"/>
+      <rect class="bar b6" x="270" y="86"  width="30" height="94" rx="4"/>
+      <rect class="bar b7" x="318" y="66"  width="30" height="114" rx="4"/>
+    </g>
+    <path d="M45 110 L93 132 L141 88 L189 36 L237 70 L285 76 L333 52 L333 180 L45 180 Z" fill="url(#area)" opacity="0.6"/>
+    <path class="line" d="M45 110 L93 132 L141 88 L189 36 L237 70 L285 76 L333 52" fill="none" stroke="#00B894" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="dot" cx="189" cy="36" r="6" fill="#00B894" stroke="#0B1426" stroke-width="2"/>
+    <line x1="20" y1="180" x2="360" y2="180" stroke="#FFFFFF" stroke-opacity="0.25"/>
+  </g>
+</svg>
