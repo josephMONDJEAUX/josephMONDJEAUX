@@ -1,86 +1,29 @@
 <img src="banner.svg" alt="Joseph Mondjeaux, Data Analyst" width="100%"/>
 
-<div align="center">
+## Salut, moi c'est Joseph 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-joseph--mondjeaux-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-mondjeaux)
-[![Email](https://img.shields.io/badge/Email-mondjeaux%40gmail.com-EC4647?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mondjeaux@gmail.com)
-![Disponible](https://img.shields.io/badge/Disponible-imm%C3%A9diatement-00B894?style=for-the-badge)
+Je viens de terminer mon diplôme d'ingénieur en Big Data Analytics à l'EIDIA (Université Euromed de Fès) et je cherche aujourd'hui un poste de Data Analyst.
 
-</div>
+Ce qui me plaît dans la data, c'est le moment où un tas de fichiers en vrac finit par répondre à une vraie question. Honnêtement, je passe souvent plus de temps à comprendre et nettoyer les données qu'à faire les graphiques, et je crois que c'est là que se joue l'essentiel.
 
-## 👋 Bonjour, moi c'est Joseph
+Pendant mon stage de fin d'études chez Bank of Africa, j'ai travaillé sur le scoring du risque en Trade Finance (Python, XGBoost, SHAP, un petit prototype sous Streamlit). Avant ça, chez Blaise & Co, je faisais surtout des tableaux de bord Power BI. Et à côté, je travaille encore en freelance pour Terre & Mer, une conciergerie de location courte durée, où j'ai automatisé pas mal de tâches avec n8n et Notion.
 
-Ingénieur d'État en **Big Data Analytics** (EIDIA, Université Euromed de Fès, 2026), je cherche un poste de **Data Analyst**.
+En ce moment, je publie sur LinkedIn une petite série de projets data autour de l'économie du Gabon.
 
-Ce que j'aime : partir de données brutes et en sortir une réponse claire. Collecte, nettoyage, modélisation, indicateurs, tableau de bord, puis la phrase qui dit ce que ça change pour la décision.
+### Ce que j'ai mis en ligne
 
-- 🏦 **Banque** : scoring du risque Trade Finance chez Bank of Africa (Python, XGBoost, SHAP, Streamlit)
-- 🚀 **Start-up** : tableaux de bord Power BI et outils d'analyse en Python chez Blaise & Co
-- 🏠 **Location courte durée** : automatisation et BI pour Terre & Mer (n8n, Notion, application web de suivi des KPI)
-- 🇬🇦 **En ce moment** : une série de projets data sur l'économie du Gabon, publiée sur LinkedIn
+<a href="https://github.com/josephMONDJEAUX/gabon-economie-baril-powerbi"><img src="https://raw.githubusercontent.com/josephMONDJEAUX/gabon-economie-baril-powerbi/main/dashboard.png" alt="Tableau de bord Gabon" width="560"/></a>
 
-## 📊 Projets à la une
+[Gabon : une économie au rythme du baril](https://github.com/josephMONDJEAUX/gabon-economie-baril-powerbi) : je voulais comprendre pourquoi les recettes du Gabon varient autant alors que la production de pétrole bouge peu. Réponse courte : tout suit le prix du baril, jusqu'au budget de l'État. Fait avec Power BI, à partir des fiches de la Banque de France.
 
-<table>
-<tr>
-<td width="55%">
-<a href="https://github.com/josephMONDJEAUX/gabon-economie-baril-powerbi">
-<img src="https://raw.githubusercontent.com/josephMONDJEAUX/gabon-economie-baril-powerbi/main/dashboard.png" alt="Tableau de bord Gabon"/>
-</a>
-</td>
-<td>
+[Olist, e-commerce au Brésil](https://github.com/josephMONDJEAUX/olist-ecommerce-bresil-powerbi) : près de 100 000 commandes, que j'ai fait passer par Python (profiling), SQL Server (nettoyage) puis Power BI. Ce qui m'a le plus marqué, c'est qu'une livraison en retard fait perdre en moyenne 2 points sur 5 à la note du client.
 
-### [🇬🇦 Gabon : une économie au rythme du baril](https://github.com/josephMONDJEAUX/gabon-economie-baril-powerbi)
+[Bike Store](https://github.com/josephMONDJEAUX/sql_skills) : un projet plus simple, où je m'entraîne aux requêtes SQL (jointures, agrégations, sous-requêtes) sur les ventes d'un magasin de vélos.
 
-La production de pétrole bouge peu, mais la valeur des exportations a été multipliée par 2,5 entre 2020 et 2022. Le prix du baril fait la pluie et le beau temps, jusque dans le budget de l'État.
+### Les outils que j'utilise le plus
 
-`Power BI` `DAX` `Modèle en étoile` `Indices base 100`
+Power BI et DAX, SQL Server, Python (pandas surtout), Excel. J'ai aussi touché à Spark, Streamlit, n8n et Git selon les projets.
 
-</td>
-</tr>
-</table>
+### Me contacter
 
-| Autres projets | Ce que j'ai fait | Outils |
-|---|---|---|
-| **[Analyse e-commerce Olist (Brésil)](https://github.com/josephMONDJEAUX/olist-ecommerce-bresil-powerbi)** | Profiling de 9 fichiers (~1,5 M de lignes), entrepôt SQL Server, dashboard ventes, livraison et satisfaction : un retard fait perdre 2 points de note | Python · SQL Server · Power BI |
-| **[Analyse des ventes Bike Store](https://github.com/josephMONDJEAUX/sql_skills)** | Analyse des ventes, clients, produits et commandes avec des requêtes SQL | SQL Server |
-| **Scoring du risque Trade Finance** | Pipelines ETL multi-sources, modèle de scoring expliqué, prototype d'aide à la décision | Python · XGBoost · SHAP · Streamlit |
-
-## 🧰 Ma boîte à outils
-
-<div align="center">
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
-| Je sais faire | Concrètement |
-|---|---|
-| 🧹 Préparer les données | ETL, nettoyage, Power Query, SQL |
-| 🧱 Modéliser | Modèle en étoile, Data Warehouse, mesures DAX |
-| 📈 Visualiser | Tableaux de bord Power BI lisibles et sourcés |
-| 🤖 Aller plus loin | Statistiques, machine learning, automatisation |
-
-## 📈 Activité GitHub
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=josephMONDJEAUX&show_icons=true&hide_border=true&bg_color=0B1426&title_color=F2A600&icon_color=00B894&text_color=B9C6DA" alt="Statistiques GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josephMONDJEAUX&layout=compact&hide_border=true&bg_color=0B1426&title_color=F2A600&text_color=B9C6DA" alt="Langages"/>
-</div>
-
-## 📫 On en parle ?
-
-Je suis basé à Fès, mobile, et disponible tout de suite. Le plus simple : un message sur [LinkedIn](https://www.linkedin.com/in/joseph-mondjeaux) ou un email à **mondjeaux@gmail.com**.
-
-<div align="center">
-<sub>Français langue maternelle · Anglais intermédiaire à avancé · Sport, voyage, cinéma</sub>
-</div>
+Je suis à Fès, prêt à bouger, et disponible tout de suite. Le plus simple, c'est de m'écrire sur [LinkedIn](https://www.linkedin.com/in/joseph-mondjeaux) ou à mondjeaux@gmail.com.
